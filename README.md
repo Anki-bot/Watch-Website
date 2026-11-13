@@ -2,7 +2,7 @@
 
 A complete, production-style watch e-commerce storefront built with **Next.js 16 (App Router)**, **React 19**, **TypeScript** and **Tailwind CSS v4**.
 
-Everything runs locally with no database, API keys or external image services. The catalogue holds 83 watches: pieces with real boutique photography use those photos, and every other piece is rendered as an original, configurable SVG illustration, so the store looks just as good offline.
+Everything runs locally with no database, API keys or external image services. The catalogue holds 88 watches: pieces with real boutique photography use those photos, and every other piece is rendered as an original, configurable SVG illustration, so the store looks just as good offline.
 
 ## Getting started
 
@@ -28,7 +28,7 @@ npm start
   - search across name, collection, reference, brand and description
   - 6 sort options, active-filter chips, mobile filter drawer, pagination
 - **Product pages** (`/watches/[slug]`) — multi-view gallery, full specifications, highlights, quantity, wishlist, stock states, related watches, brand story and Product JSON-LD.
-- **Brand pages** (`/brands`, `/brands/[slug]`) — all 18 maisons with dedicated collection pages, plus photo libraries for the houses where boutique photography exists.
+- **Brand pages** (`/brands`, `/brands/[slug]`) — all 19 maisons with dedicated collection pages, plus photo libraries for the houses where boutique photography exists.
 - **Women's section** (`/women`) — every women's piece in one editorial page, with maison shortcuts and a link into the filtered catalogue.
 - **Wishlist** (`/wishlist`) — persisted in `localStorage`, move-all-to-bag and clear actions.
 - **Bag** (`/cart`) — slide-over drawer + full cart page, stock-aware quantities, free-shipping progress and order summary.
@@ -59,7 +59,7 @@ components/
 lib/
   types.ts                 Domain types
   watches.ts               Watch catalogue + helpers
-  brands.ts                18 maisons
+  brands.ts                19 maisons
   filters.ts               Filtering, sorting, URL query helpers
   info.ts                  Information page content
   format.ts                Price, cart and small utilities
@@ -113,9 +113,9 @@ back to the SVG renderer automatically.
    `public/watches/<brand-slug>/thumbs/<family>/` (1400 px and 640 px on the
    long edge, JPEG quality ~80–84).
 2. Generate a gallery data file — see `lib/fossil-gallery.ts`,
-   `lib/rado-gallery.ts`, `lib/tommy-gallery.ts`, `lib/tissot-gallery.ts`.
-   Each item needs `src`, `thumb`, `alt`, `title`, `folder`, `group`, `width`
-   and `height`.
+   `lib/rado-gallery.ts`, `lib/cartier-gallery.ts`, `lib/chanel-gallery.ts`,
+   `lib/tommy-gallery.ts`, `lib/tissot-gallery.ts`. Each item needs `src`,
+   `thumb`, `alt`, `title`, `folder`, `group`, `width` and `height`.
 3. Register it in `lib/brand-galleries.ts` so the brand page shows the photo
    library and lightbox.
 4. Attach the group to a product in `lib/watches.ts` via the `imagesFrom`

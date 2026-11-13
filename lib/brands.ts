@@ -181,6 +181,16 @@ export const brands: Brand[] = [
       "Rado has spent six decades turning materials into design. The scratch-resistant DiaStar of 1962 and the dive-ready Captain Cook of the same year established its twin obsessions — durability and shape. Today its high-tech ceramic cases, skeletonised dials and mirror-polished bracelets are unmistakably Rado: sleek, modern and built to stay that way.",
     accent: "#5a6068",
   },
+  {
+    slug: "chanel",
+    name: "Chanel",
+    country: "France",
+    founded: 1910,
+    tagline: "Elegance, set in motion",
+    description:
+      "Gabrielle Chanel began with hats and went on to redefine how women dressed. The house's watches carry that same clarity of line: the Première of 1987 borrowed the shape of the Place Vendôme and the stopper of the N°5 bottle, while the J12 later made ceramic a luxury material. Restrained, graphic and unmistakably Parisian.",
+    accent: "#111111",
+  },
 ];
 
 export function getBrand(slug: string): Brand | undefined {

@@ -94,6 +94,7 @@ export default function HomePage() {
     "tommy-hilfiger",
     "fossil",
     "rado",
+    "chanel",
   ]
     .map((slug) => brands.find((brand) => brand.slug === slug))
     .filter((brand): brand is NonNullable<typeof brand> => Boolean(brand));

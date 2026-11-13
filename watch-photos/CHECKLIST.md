@@ -40,13 +40,25 @@ Brand folder: `incoming/breitling/`
 
 Brand folder: `incoming/cartier/`
 
-- [ ] **Santos de Cartier Large** — Men · Ref. WSSA0018
-  `incoming/cartier/Santos de Cartier Large/`
-- [ ] **Ballon Bleu de Cartier 40** — Unisex · Ref. WSBB0040
-  `incoming/cartier/Ballon Bleu de Cartier 40/`
-- [ ] **Tank Must Large** — Unisex · Ref. WSTA0041
-  `incoming/cartier/Tank Must Large/`
-- [ ] Unsure about any of the above? Use `incoming/cartier/_unsorted/`
+20 photos delivered here, plus 2 Ronde Solo photos that arrived in the Chanel
+folder (`28460`, `28464`) — **22 used** in total. Sorted into four photo
+families. Prices and references are not confirmed for these families, so every
+piece shows **Price on request**. The three original catalogue entries (Santos
+de Cartier Large, Ballon Bleu 40, Tank Must Large) keep their SVG renders until
+matching photographs arrive.
+
+- [x] **Santos de Cartier** — Unisex · 4 photos
+  `1014`, `1041`, `1061`, `15900`
+- [x] **Santos-Dumont** — Men · 3 photos
+  `9336`, `9338`, `9340`
+- [x] **Panthère de Cartier** — Women · 8 photos
+  `3560`, `3563`, `16654`, `16660`, `16666`, `16669`, `16673`, `16677`
+- [x] **Ronde Solo** — Women · 7 photos
+  `28460`, `28464` (from the Chanel folder), `20087`, `20091`, `20094`, `20097`, `29967`
+
+**Excluded:** none.
+
+See `incoming/cartier/README.md` for the per-photo breakdown.
 
 ## Casio
 
@@ -59,6 +71,23 @@ Brand folder: `incoming/casio/`
 - [ ] **Sheen Solar** — Women · Ref. SHE-4527D-7A
   `incoming/casio/Sheen Solar/`
 - [ ] Unsure about any of the above? Use `incoming/casio/_unsorted/`
+
+## Chanel
+
+Brand folder: `incoming/chanel/`
+
+8 photos delivered, **6 used**. Two Cartier Ronde Solo photos (`28460`, `28464`)
+were in this folder by mistake and are used on the Cartier page instead. One
+model family. Prices and references are not confirmed, so the piece shows
+**Price on request**.
+
+- [x] **Première** — Women · 6 photos
+  `28432`, `28436`, `28440`, `28448`, `30000`, `30004`
+
+**Excluded:** `28460`, `28464` — Cartier Ronde Solo, filed in the wrong brand
+folder (now used on Cartier).
+
+See `incoming/chanel/README.md` for the per-photo breakdown.
 
 ## Citizen
 
