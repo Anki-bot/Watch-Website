@@ -240,6 +240,44 @@ every piece shows **Price on request** with an enquire link.
 
 See `incoming/Fossil-Women/README.md` for the per-photo breakdown.
 
+## Rado
+
+Brand folder: `incoming/rado/`
+
+133 photos delivered, **123 used**. The 71 WhatsApp status screenshots were
+normalised (top UI bar and reply bar cropped) before optimising. Sorted into 11
+model families. Prices, case sizes and references are not confirmed, so every
+Rado piece shows **Price on request** with an enquire link.
+
+- [x] **Captain Cook** — Men · 25 photos
+  `1176`, `1184`, `1189`, `1195`, `1208`, `5124`, `5135`, `5139`, `5151`, `5154`, `5160`, `5163`, `5166`, `5169`, `5172`, `5178`, `7075`, `7082`, `7090`, `7093`, `7098`, `7100`, `7102`, `7154`, `7162`
+- [x] **Captain Cook Skeleton** — Men · 14 photos
+  `30789`, `30793`, `30795`, `30799`, `30801`, `30803`, `30808`, `30813`, `30827`, `30829`, `30831`, `5157`, `5184`, `7185`
+- [x] **True Square Skeleton** — Unisex · 4 photos
+  `5181`, `5187`, `7113`, `7116`
+- [x] **Integral** — Women · 2 photos
+  `7037`, `7106`
+- [x] **True Thinline** — Unisex · 7 photos
+  `5471`, `7040`, `7070`, `7131`, `7169`, `7182`, `1232`
+- [x] **Coupole Jubilé** — Women · 35 photos
+  `3016`, `3018`, `3020`, `3022`, `3024`, `3026`, `3028`, `3030`, `3032`, `3034`, `3036`, `3038`, `3040`, `3042`, `1199`, `1214`, `1216`, `1220`, `1224`, `1226`, `1234`, `16307`, `7043`, `7061`, `7064`, `7096`, `7139`, `7141`, `7144`, `7147`, `7156`, `7166`, `7173`, `7176`, `7188`
+- [x] **Sintra Jubilé** — Women · 5 photos
+  `5459`, `5462`, `5465`, `5468`, `5474`
+- [x] **DiaStar Jubilé** — Women · 4 photos
+  `1116`, `1211`, `1222`, `7077`
+- [x] **Centrix Chronograph** — Women · 11 photos
+  `1192`, `1197`, `1202`, `7067`, `7073`, `7104`, `7108`, `7110`, `7124`, `7136`, `7179`
+- [x] **HyperChrome Chronograph** — Men · 13 photos
+  `7034`, `7120`, `7128`, `7151`, `7171`, `17209`, `17214`, `17217`, `17220`, `17223`, `17226`, `17229`, `17232`
+- [x] **True Open Heart** — Unisex · 3 photos
+  `1186`, `7084`, `7191`
+
+**Excluded:** `1134` (three watches in one frame), `12693` (shop counter,
+background clutter), `5193`, `7205`, `7207`, `7209`, `7211`, `7213`, `7215`,
+`7217` (two watches per frame).
+
+See `incoming/rado/README.md` for the per-photo breakdown.
+
 ## Tudor
 
 Brand folder: `incoming/tudor/`

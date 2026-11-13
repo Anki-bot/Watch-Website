@@ -1,6 +1,7 @@
 import type { GalleryItem } from "./gallery";
 import { armaniGallery } from "./armani-gallery";
 import { fossilGallery } from "./fossil-gallery";
+import { radoGallery } from "./rado-gallery";
 import { tissotGallery } from "./tissot-gallery";
 import { tommyGallery } from "./tommy-gallery";
 
@@ -13,4 +14,5 @@ export const brandGalleries: Record<string, GalleryItem[]> = {
   "armani-exchange": armaniGallery,
   "tommy-hilfiger": tommyGallery,
   fossil: fossilGallery,
+  rado: radoGallery,
 };

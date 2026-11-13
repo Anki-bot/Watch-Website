@@ -171,6 +171,16 @@ export const brands: Brand[] = [
       "Fossil has been making American-designed watches since 1984, with a playful vintage streak. Slim rectangles, cushion cases, crystal-set bezels and gift-ready packaging — designed in Texas, worn everywhere.",
     accent: "#7a2b2b",
   },
+  {
+    slug: "rado",
+    name: "Rado",
+    country: "Switzerland",
+    founded: 1917,
+    tagline: "The master of materials",
+    description:
+      "Rado has spent six decades turning materials into design. The scratch-resistant DiaStar of 1962 and the dive-ready Captain Cook of the same year established its twin obsessions — durability and shape. Today its high-tech ceramic cases, skeletonised dials and mirror-polished bracelets are unmistakably Rado: sleek, modern and built to stay that way.",
+    accent: "#5a6068",
+  },
 ];
 
 export function getBrand(slug: string): Brand | undefined {
