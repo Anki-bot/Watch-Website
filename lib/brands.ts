@@ -191,6 +191,26 @@ export const brands: Brand[] = [
       "Gabrielle Chanel began with hats and went on to redefine how women dressed. The house's watches carry that same clarity of line: the Première of 1987 borrowed the shape of the Place Vendôme and the stopper of the N°5 bottle, while the J12 later made ceramic a luxury material. Restrained, graphic and unmistakably Parisian.",
     accent: "#111111",
   },
+  {
+    slug: "patek-philippe",
+    name: "Patek Philippe",
+    country: "Switzerland",
+    founded: 1839,
+    tagline: "Generations of fine watchmaking",
+    description:
+      "Patek Philippe has been making watches in Geneva since 1839, and its name is shorthand for the very top of the craft. The Calatrava, the perpetual calendar and the 1976 Nautilus — Gérald Genta's porthole-shaped sports watch — are all benchmarks, finished to a standard few houses attempt.",
+    accent: "#3a4a6b",
+  },
+  {
+    slug: "lamborghini",
+    name: "Tonino Lamborghini",
+    country: "Italy",
+    founded: 1981,
+    tagline: "The shield of Italian speed",
+    description:
+      "Founded by Tonino Lamborghini, son of Ferruccio, the house translates the language of Italian supercars into watches. Its signature Spyder case is shaped like the shield that holds the charging Miura bull: angular, aggressive and unmistakable, with carbon-fibre dials and racing colours.",
+    accent: "#b08d2f",
+  },
 ];
 
 export function getBrand(slug: string): Brand | undefined {

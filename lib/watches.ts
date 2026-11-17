@@ -6,6 +6,8 @@ import { fossilGallery } from "./fossil-gallery";
 import { radoGallery } from "./rado-gallery";
 import { cartierGallery } from "./cartier-gallery";
 import { chanelGallery } from "./chanel-gallery";
+import { lamborghiniGallery } from "./lamborghini-gallery";
+import { patekPhilippeGallery } from "./patek-philippe-gallery";
 
 type GallerySourceItem = {
   src: string;
@@ -66,6 +68,14 @@ function cartierImages(group: string, preferred?: string): WatchImage[] {
 
 function chanelImages(group: string, preferred?: string): WatchImage[] {
   return imagesFrom(chanelGallery, group, preferred);
+}
+
+function lamborghiniImages(group: string, preferred?: string): WatchImage[] {
+  return imagesFrom(lamborghiniGallery, group, preferred);
+}
+
+function patekImages(group: string, preferred?: string): WatchImage[] {
+  return imagesFrom(patekPhilippeGallery, group, preferred);
 }
 
 export const watches: Watch[] = [
@@ -2361,6 +2371,120 @@ export const watches: Watch[] = [
       "Water-resistant to 50 metres",
     ],
     images: radoImages("True Open Heart"),
+  },
+
+  {
+    slug: "lamborghini-spyder",
+    name: "Spyder",
+    brand: "lamborghini",
+    collection: "Spyder",
+    price: 0,
+    priceOnRequest: true,
+    gender: "Men",
+    movement: "Quartz",
+    caseSize: 50,
+    caseMaterial: "Stainless steel",
+    caseTone: "rose-gold",
+    dialName: "Black",
+    dialHex: "#16181b",
+    dialTexture: "matte",
+    chrono: true,
+    strapName: "Rubber strap",
+    strapType: "Rubber",
+    strapHex: "#1e1f22",
+    bezel: "smooth",
+    waterResistance: "100 m",
+    glass: "Sapphire",
+    year: 2025,
+    condition: "New",
+    rating: 0,
+    reviewCount: 0,
+    stock: 1,
+    description:
+      "The Spyder is Tonino Lamborghini's signature: a shield-shaped case modelled on the badge that holds the charging Miura bull. Inside, a quartz chronograph drives three carbon-fibre counters, and the rubber strap carries the name of the house. This gallery shows the family in rose gold and steel, with black, blue and red-accented dials.",
+    features: [
+      "Quartz chronograph with three counters",
+      "Shield-shaped stainless steel case",
+      "Carbon-fibre dial with the charging bull",
+      "Rubber strap with engraved hardware",
+      "Water-resistant to 100 metres",
+    ],
+    images: lamborghiniImages("Spyder", "29982"),
+  },
+  {
+    slug: "patek-philippe-nautilus",
+    name: "Nautilus",
+    brand: "patek-philippe",
+    collection: "Nautilus",
+    price: 0,
+    priceOnRequest: true,
+    gender: "Unisex",
+    movement: "Automatic",
+    caseSize: 40,
+    caseMaterial: "Stainless steel",
+    caseTone: "steel",
+    dialName: "Blue",
+    dialHex: "#1c3a63",
+    dialTexture: "sunburst",
+    dialStyle: "batons",
+    strapName: "Steel bracelet",
+    strapType: "Steel",
+    strapHex: "#b9c0c7",
+    bezel: "smooth",
+    waterResistance: "120 m",
+    glass: "Sapphire",
+    year: 2025,
+    condition: "New",
+    rating: 0,
+    reviewCount: 0,
+    stock: 1,
+    description:
+      "Introduced in 1976, the Nautilus was Gérald Genta's porthole-shaped sports watch — a rounded octagon with integral lugs and a horizontally embossed dial. This gallery gathers the family in steel, rose gold and black DLC, on bracelets and leather straps, with white, blue, green and black dials.",
+    features: [
+      "Automatic movement",
+      "Porthole-shaped case with integral lugs",
+      "Horizontally embossed dial",
+      "Steel, rose-gold or black DLC finish",
+      "Water-resistant to 120 metres",
+    ],
+    images: patekImages("Nautilus", "18441"),
+  },
+  {
+    slug: "patek-philippe-calatrava-skeleton",
+    name: "Calatrava Skeleton",
+    brand: "patek-philippe",
+    collection: "Calatrava",
+    price: 0,
+    priceOnRequest: true,
+    gender: "Men",
+    movement: "Automatic",
+    caseSize: 39,
+    caseMaterial: "18k rose gold",
+    caseTone: "rose-gold",
+    dialName: "Skeleton",
+    dialHex: "#cbb98f",
+    dialTexture: "matte",
+    strapName: "Brown alligator leather",
+    strapType: "Leather",
+    strapHex: "#5a3a28",
+    bezel: "smooth",
+    waterResistance: "30 m",
+    glass: "Sapphire",
+    year: 2025,
+    condition: "New",
+    rating: 0,
+    reviewCount: 0,
+    stock: 1,
+    description:
+      "A Calatrava stripped back to its movement. The dial is open-worked to reveal the bridges, wheels and balance, framed by a peripheral chapter ring and a rose-gold case on brown alligator. Two photographs show the piece in its presentation box and in close-up.",
+    features: [
+      "Automatic skeleton movement",
+      "Open-worked dial with exposed bridges",
+      "18k rose-gold case",
+      "Brown alligator leather strap",
+      "Water-resistant to 30 metres",
+    ],
+    images: patekImages("Calatrava Skeleton", "28163"),
   },
 
   {

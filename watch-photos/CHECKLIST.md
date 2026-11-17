@@ -137,6 +137,21 @@ Brand folder: `incoming/iwc/`
   `incoming/iwc/Portofino 34/`
 - [ ] Unsure about any of the above? Use `incoming/iwc/_unsorted/`
 
+## Lamborghini (Tonino Lamborghini)
+
+Brand folder: `incoming/lamborghini/`
+
+6 photos delivered, **all 6 used**. One model family (the shield-shaped Spyder
+chronograph). Prices and references are not confirmed, so the piece shows
+**Price on request**.
+
+- [x] **Spyder** — Men · 6 photos
+  `29982`, `29985`, `29988`, `29991`, `29994`, `29997`
+
+**Excluded:** none.
+
+See `incoming/lamborghini/README.md` for the per-photo breakdown.
+
 ## Longines
 
 Brand folder: `incoming/longines/`
@@ -162,6 +177,24 @@ Brand folder: `incoming/omega/`
 - [ ] **De Ville Prestige 39.5** — Unisex · Ref. 434.13.40.20.02.001
   `incoming/omega/De Ville Prestige 39.5/`
 - [ ] Unsure about any of the above? Use `incoming/omega/_unsorted/`
+
+## Patek Philippe
+
+Brand folder: `incoming/patek-philippe/`
+
+21 photos delivered, **all 21 used**. Sorted into two model families. Prices and
+references are not confirmed, so both pieces show **Price on request**.
+
+- [x] **Nautilus** — Unisex · 19 photos
+  `10672`, `10676`, `10728`, `10732`, `10736`, `10852`, `10858`, `10916`,
+  `10919`, `18426`, `18429`, `18432`, `18435`, `18438`, `18441`, `18444`,
+  `18447`, `18450`, `29955`
+- [x] **Calatrava Skeleton** — Men · 2 photos
+  `28163`, `28165`
+
+**Excluded:** none.
+
+See `incoming/patek-philippe/README.md` for the per-photo breakdown.
 
 ## Rolex
 

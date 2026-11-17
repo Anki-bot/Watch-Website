@@ -89,7 +89,9 @@ export default async function BrandPage({ params }: BrandPageProps) {
                 <div>
                   <dd className="font-display text-2xl">{brandWatches.length}</dd>
                   <dt className="mt-0.5 text-[9px] uppercase tracking-[0.2em] text-cream/40">
-                    Pieces in collection
+                    {brandWatches.length === 1
+                      ? "Piece in collection"
+                      : "Pieces in collection"}
                   </dt>
                 </div>
                 <div>

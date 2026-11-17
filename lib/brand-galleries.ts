@@ -3,6 +3,8 @@ import { armaniGallery } from "./armani-gallery";
 import { cartierGallery } from "./cartier-gallery";
 import { chanelGallery } from "./chanel-gallery";
 import { fossilGallery } from "./fossil-gallery";
+import { lamborghiniGallery } from "./lamborghini-gallery";
+import { patekPhilippeGallery } from "./patek-philippe-gallery";
 import { radoGallery } from "./rado-gallery";
 import { tissotGallery } from "./tissot-gallery";
 import { tommyGallery } from "./tommy-gallery";
@@ -19,4 +21,6 @@ export const brandGalleries: Record<string, GalleryItem[]> = {
   rado: radoGallery,
   cartier: cartierGallery,
   chanel: chanelGallery,
+  "patek-philippe": patekPhilippeGallery,
+  lamborghini: lamborghiniGallery,
 };
