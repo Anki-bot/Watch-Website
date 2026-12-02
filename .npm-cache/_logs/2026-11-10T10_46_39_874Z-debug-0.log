@@ -1,0 +1,29 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@12.2.0
+2 info using node@v24.21.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/ankitkumar/Desktop/CODE/ACTIVITY/.npmrc
+5 silly config load:file:/Users/ankitkumar/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev"
+9 verbose logfile logs-max:10 dir:/Users/ankitkumar/Desktop/CODE/ACTIVITY/.npm-cache/_logs/2026-11-10T10_46_39_874Z-
+10 verbose logfile /Users/ankitkumar/Desktop/CODE/ACTIVITY/.npm-cache/_logs/2026-11-10T10_46_39_874Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 notice run elite-watches@1.0.0 predev
+14 notice run npm run verify:watch-images && npm run verify:watch-layers
+15 notice run elite-watches@1.0.0 dev
+16 notice run next dev
+17 http fetch GET 200 https://registry.npmjs.org/npm 6494ms
+18 verbose cwd /Users/ankitkumar/Desktop/CODE/ACTIVITY
+19 verbose os Darwin 27.0.0
+20 verbose node v24.21.0
+21 verbose npm  v12.2.0
+22 notice
+22 notice New [36mpatch[39m version of npm available! [36m12.2.0[39m -> [34m12.2.2[39m
+22 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v12.2.2[39m
+22 notice To update run: [4mnpm install -g npm@12.2.2[24m
+22 notice  { force: true, Symbol(proc-log.meta): true }
+23 verbose exit 0
+24 info ok
